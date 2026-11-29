@@ -1,15 +1,17 @@
-# 🟡 `internal/analysis/lsp`
+# 🟢 `internal/analysis/lsp`
 
 [← All Packages](../../../index.md) · [← Report Card](../../../../REPORT_CARD.md)
 
-**Grade:** 🟡 C (79.4%)  
-**Units:** 1 · **Passing:** 1 / 1
+**Grade:** 🟢 B (84.1%)  
+**Units:** 3 · **Passing:** 3 / 3
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [Request](client.go/Request.md) | method | 🟡 C | 79.4% | certified_with_observations | 2027-01-12 |
+| [DocumentSymbols](client.go/DocumentSymbols.md) | method | 🟢 B | 81.1% | certified | 2027-01-13 |
+| [Notify](client.go/Notify.md) | method | 🟢 B | 81.1% | certified | 2027-01-13 |
+| [ReferenceParams](types.go/ReferenceParams.md) | class | 🟢 A- | 90.0% | certified | 2027-01-13 |
 
 ---
 

@@ -2,21 +2,19 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 B+ (90.0%)  
-**Units:** 8 · **Passing:** 8 / 8
+**Grade:** 🟢 B+ (89.5%)  
+**Units:** 6 · **Passing:** 6 / 6
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [writeArchLayerStructure](architect_report.go/writeArchLayerStructure.md) | function | 🟢 B+ | 87.2% | certified | 2027-01-12 |
-| [writeUnitIdentity](report_tree.go/writeUnitIdentity.md) | function | 🟢 B+ | 87.2% | certified | 2027-01-12 |
-| [Analyzable](report_tree.go/Analyzable.md) | method | 🟢 B+ | 88.9% | certified | 2027-01-12 |
-| [UnitReport](full.go/UnitReport.md) | class | 🟢 A- | 90.0% | certified | 2027-01-12 |
-| [health_test.go](health_test.go.md) | file | 🟢 A- | 90.0% | certified | 2027-01-12 |
-| [pkgRow](site.go/pkgRow.md) | class | 🟢 A- | 90.0% | certified | 2027-01-12 |
-| [computeDeltaDisplay](architect_report.go/computeDeltaDisplay.md) | function | 🟢 A | 93.3% | certified | 2027-01-12 |
-| [findHighestRisk](detailed.go/findHighestRisk.md) | function | 🟢 A | 93.3% | certified | 2027-01-12 |
+| [writeLanguageDetail](full.go/writeLanguageDetail.md) | function | 🟢 B | 85.6% | certified | 2027-01-13 |
+| [PassRateKnown](report_tree.go/PassRateKnown.md) | method | 🟢 B+ | 88.9% | certified | 2027-01-13 |
+| [full_unassessed_test.go](full_unassessed_test.go.md) | file | 🟢 B+ | 89.4% | certified | 2027-01-13 |
+| [dimRow](site.go/dimRow.md) | class | 🟢 A- | 90.0% | certified | 2027-01-13 |
+| [pkgRow](site.go/pkgRow.md) | class | 🟢 A- | 90.0% | certified | 2027-01-13 |
+| [findHighestRisk](detailed.go/findHighestRisk.md) | function | 🟢 A | 93.3% | certified | 2027-01-13 |
 
 ---
 

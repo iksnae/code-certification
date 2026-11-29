@@ -2,16 +2,15 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 A- (90.9%)  
-**Units:** 3 · **Passing:** 3 / 3
+**Grade:** 🟢 A- (91.4%)  
+**Units:** 2 · **Passing:** 2 / 2
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [DiscoverSubmodules](workspace.go/DiscoverSubmodules.md) | function | 🟢 B+ | 89.4% | certified | 2027-01-12 |
-| [SubmoduleSummary](aggregate.go/SubmoduleSummary.md) | class | 🟢 A- | 90.0% | certified | 2027-01-12 |
-| [formatRate](report.go/formatRate.md) | function | 🟢 A | 93.3% | certified | 2027-01-12 |
+| [workspace_test.go](workspace_test.go.md) | file | 🟢 B+ | 89.4% | certified | 2027-01-13 |
+| [formatWorkspaceIndex](report.go/formatWorkspaceIndex.md) | function | 🟢 A | 93.3% | certified | 2027-01-13 |
 
 ---
 
