@@ -2,15 +2,16 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 B (85.0%)  
-**Units:** 2 · **Passing:** 2 / 2
+**Grade:** 🟢 A- (91.3%)  
+**Units:** 3 · **Passing:** 3 / 3
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [CertifyDataLoader](dataLoader.ts/CertifyDataLoader.md) | class | 🟢 B | 80.0% | certified | 2027-01-13 |
-| [BRAND_COLORS](constants.ts/BRAND_COLORS.md) | function | 🟢 A- | 90.0% | certified | 2027-01-13 |
+| [promptInstall](certifyBinary.ts/promptInstall.md) | function | 🟢 B+ | 88.8% | certified | 2027-01-14 |
+| [startWatching](dataLoader.ts/startWatching.md) | method | 🟢 A- | 91.9% | certified | 2027-01-14 |
+| [ensureBinary](extension.ts/ensureBinary.md) | function | 🟢 A | 93.1% | certified | 2027-01-14 |
 
 ---
 

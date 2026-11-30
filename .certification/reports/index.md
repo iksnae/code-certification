@@ -3,29 +3,27 @@
 [← Report Card](../REPORT_CARD.md)
 
 **Repository:** `iksnae/code-certification`  
-**Commit:** `808a07924`  
-**Overall:** 🟢 B+ (88.3%)  
+**Commit:** `68e897116`  
+**Overall:** 🟢 B+ (88.7%)  
 **Units:** 50 · **Passing:** 50 · **Failing:** 0
 
 ## Packages
 
 | Package | Units | Grade | Score | Pass Rate |
 |---------|------:|:-----:|------:|----------:|
-| [cmd/certify](cmd/certify/index.md) | 6 | 🟢 B | 86.7% | 100% |
-| [internal/agent](internal/agent/index.md) | 9 | 🟢 B+ | 89.4% | 100% |
-| [internal/analysis](internal/analysis/index.md) | 9 | 🟢 B | 84.8% | 100% |
-| [internal/analysis/lsp](internal/analysis/lsp/index.md) | 3 | 🟢 B | 84.1% | 100% |
-| [internal/domain](internal/domain/index.md) | 3 | 🟢 A- | 90.7% | 100% |
-| [internal/evidence](internal/evidence/index.md) | 1 | 🟢 B+ | 88.9% | 100% |
-| [internal/github](internal/github/index.md) | 2 | 🟢 A- | 91.1% | 100% |
-| [internal/override](internal/override/index.md) | 1 | 🟢 A- | 90.0% | 100% |
-| [internal/policy](internal/policy/index.md) | 1 | 🟢 A- | 90.0% | 100% |
-| [internal/queue](internal/queue/index.md) | 1 | 🟢 A | 93.3% | 100% |
-| [internal/record](internal/record/index.md) | 3 | 🟢 A- | 92.2% | 100% |
-| [internal/report](internal/report/index.md) | 6 | 🟢 B+ | 89.5% | 100% |
-| [internal/workspace](internal/workspace/index.md) | 2 | 🟢 A- | 91.4% | 100% |
-| [vscode-certify/src](vscode-certify/src/index.md) | 2 | 🟢 B | 85.0% | 100% |
-| [vscode-certify/src/dashboard](vscode-certify/src/dashboard/index.md) | 1 | 🟢 A- | 92.5% | 100% |
+| [cmd/certify](cmd/certify/index.md) | 3 | 🟢 B | 85.7% | 100% |
+| [internal/agent](internal/agent/index.md) | 8 | 🟢 A- | 90.2% | 100% |
+| [internal/analysis](internal/analysis/index.md) | 6 | 🟢 B | 85.7% | 100% |
+| [internal/analysis/lsp](internal/analysis/lsp/index.md) | 2 | 🟢 B+ | 87.8% | 100% |
+| [internal/domain](internal/domain/index.md) | 1 | 🟢 A- | 92.2% | 100% |
+| [internal/engine](internal/engine/index.md) | 2 | 🟢 B+ | 89.4% | 100% |
+| [internal/evidence](internal/evidence/index.md) | 14 | 🟢 B+ | 88.3% | 100% |
+| [internal/policy](internal/policy/index.md) | 2 | 🟢 B+ | 87.2% | 100% |
+| [internal/queue](internal/queue/index.md) | 1 | 🟢 A- | 90.0% | 100% |
+| [internal/record](internal/record/index.md) | 3 | 🟢 B+ | 89.8% | 100% |
+| [internal/report](internal/report/index.md) | 4 | 🟢 A- | 90.6% | 100% |
+| [internal/workspace](internal/workspace/index.md) | 1 | 🟢 A- | 90.0% | 100% |
+| [vscode-certify/src](vscode-certify/src/index.md) | 3 | 🟢 A- | 91.3% | 100% |
 
 ---
 
