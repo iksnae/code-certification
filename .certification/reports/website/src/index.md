@@ -9,7 +9,7 @@
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [collections](content.config.ts/collections.md) | function | 🟢 A- | 90.0% | certified | 2027-01-14 |
+| [collections](content.config.ts/collections.md) | function | 🟢 A- | 90.0% | certified | 2027-01-15 |
 
 ---
 
