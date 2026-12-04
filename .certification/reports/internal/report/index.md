@@ -2,21 +2,15 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 B+ (89.6%)  
-**Units:** 8 · **Passing:** 8 / 8
+**Grade:** 🟢 B+ (87.2%)  
+**Units:** 2 · **Passing:** 2 / 2
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [FormatCardMarkdown](card.go/FormatCardMarkdown.md) | function | 🟢 B | 83.9% | certified | 2027-01-16 |
-| [writeUnitIdentity](report_tree.go/writeUnitIdentity.md) | function | 🟢 B+ | 87.2% | certified | 2027-01-16 |
-| [full_test.go](full_test.go.md) | file | 🟢 B+ | 89.4% | certified | 2027-01-16 |
-| [cleanDir](report_tree.go/cleanDir.md) | function | 🟢 B+ | 89.4% | certified | 2027-01-16 |
-| [LanguageDetail](full.go/LanguageDetail.md) | class | 🟢 A- | 90.0% | certified | 2027-01-16 |
-| [site_search_test.go](site_search_test.go.md) | file | 🟢 A- | 90.0% | certified | 2027-01-16 |
-| [sortedKeys](full.go/sortedKeys.md) | function | 🟢 A | 93.3% | certified | 2027-01-16 |
-| [passRate](report_tree.go/passRate.md) | method | 🟢 A | 93.3% | certified | 2027-01-16 |
+| [writeLanguageDetail](full.go/writeLanguageDetail.md) | function | 🟢 B | 85.6% | certified | 2027-01-18 |
+| [BuildSearchIndex](site_search.go/BuildSearchIndex.md) | function | 🟢 B+ | 88.9% | certified | 2027-01-18 |
 
 ---
 

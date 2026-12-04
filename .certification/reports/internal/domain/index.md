@@ -2,16 +2,18 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 A- (90.4%)  
-**Units:** 3 · **Passing:** 3 / 3
+**Grade:** 🟢 A- (90.2%)  
+**Units:** 5 · **Passing:** 5 / 5
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [String](override.go/String.md) | method | 🟢 B+ | 88.9% | certified | 2027-01-16 |
-| [String](unit.go/String.md) | method | 🟢 B+ | 88.9% | certified | 2027-01-16 |
-| [WeightedAverage](dimension.go/WeightedAverage.md) | method | 🟢 A | 93.3% | certified | 2027-01-16 |
+| [RemainingAt](expiry.go/RemainingAt.md) | method | 🟢 B+ | 88.9% | certified | 2027-01-18 |
+| [String](unit.go/String.md) | method | 🟢 B+ | 88.9% | certified | 2027-01-18 |
+| [ModelAssignments](config.go/ModelAssignments.md) | class | 🟢 A- | 90.0% | certified | 2027-01-18 |
+| [Grade](dimension.go/Grade.md) | class | 🟢 A- | 90.0% | certified | 2027-01-18 |
+| [WeightedAverage](dimension.go/WeightedAverage.md) | method | 🟢 A | 93.3% | certified | 2027-01-18 |
 
 ---
 
