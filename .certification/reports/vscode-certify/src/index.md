@@ -2,14 +2,16 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 A- (91.9%)  
-**Units:** 1 · **Passing:** 1 / 1
+**Grade:** 🟢 A- (91.3%)  
+**Units:** 3 · **Passing:** 3 / 3
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [hasGitSubmodules](dataLoader.ts/hasGitSubmodules.md) | method | 🟢 A- | 91.9% | certified | 2027-01-18 |
+| [AgentConfig](types.ts/AgentConfig.md) | class | 🟢 A- | 90.0% | certified | 2027-01-19 |
+| [constructor](dataLoader.ts/constructor.md) | method | 🟢 A- | 91.9% | certified | 2027-01-19 |
+| [startWatching](dataLoader.ts/startWatching.md) | method | 🟢 A- | 91.9% | certified | 2027-01-19 |
 
 ---
 

@@ -2,18 +2,20 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 A- (90.2%)  
-**Units:** 5 · **Passing:** 5 / 5
+**Grade:** 🟢 A- (90.3%)  
+**Units:** 7 · **Passing:** 7 / 7
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [RemainingAt](expiry.go/RemainingAt.md) | method | 🟢 B+ | 88.9% | certified | 2027-01-18 |
-| [String](unit.go/String.md) | method | 🟢 B+ | 88.9% | certified | 2027-01-18 |
-| [ModelAssignments](config.go/ModelAssignments.md) | class | 🟢 A- | 90.0% | certified | 2027-01-18 |
-| [Grade](dimension.go/Grade.md) | class | 🟢 A- | 90.0% | certified | 2027-01-18 |
-| [WeightedAverage](dimension.go/WeightedAverage.md) | method | 🟢 A | 93.3% | certified | 2027-01-18 |
+| [IsGlobal](policy.go/IsGlobal.md) | method | 🟢 B+ | 88.9% | certified | 2027-01-19 |
+| [IssueConfig](config.go/IssueConfig.md) | class | 🟢 A- | 90.0% | certified | 2027-01-19 |
+| [PolicyPack](policy.go/PolicyPack.md) | class | 🟢 A- | 90.0% | certified | 2027-01-19 |
+| [CertificationRecord](record.go/CertificationRecord.md) | class | 🟢 A- | 90.0% | certified | 2027-01-19 |
+| [CertificationRun](record.go/CertificationRun.md) | class | 🟢 A- | 90.0% | certified | 2027-01-19 |
+| [Status](record.go/Status.md) | class | 🟢 A- | 90.0% | certified | 2027-01-19 |
+| [WithUnassessedVerdict](record.go/WithUnassessedVerdict.md) | method | 🟢 A | 93.3% | certified | 2027-01-19 |
 
 ---
 
