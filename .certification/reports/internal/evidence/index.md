@@ -2,17 +2,17 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 B+ (87.5%)  
+**Grade:** 🟢 B+ (89.6%)  
 **Units:** 4 · **Passing:** 4 / 4
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [cargoMsg](tools.go/cargoMsg.md) | class | 🟢 B | 85.6% | certified | 2027-01-19 |
-| [eslintMsg](tools.go/eslintMsg.md) | class | 🟢 B | 85.6% | certified | 2027-01-19 |
-| [modules_test.go](modules_test.go.md) | file | 🟢 B+ | 89.4% | certified | 2027-01-19 |
-| [CoverageProfile](executor.go/CoverageProfile.md) | method | 🟢 B+ | 89.4% | certified | 2027-01-19 |
+| [pytestJUnitSuites](tools.go/pytestJUnitSuites.md) | class | 🟢 B | 85.6% | certified | 2027-01-20 |
+| [modules_test.go](modules_test.go.md) | file | 🟢 B+ | 89.4% | certified | 2027-01-20 |
+| [executor_test.go](executor_test.go.md) | file | 🟢 A- | 90.0% | certified | 2027-01-20 |
+| [AnalyzeGoFile](structural.go/AnalyzeGoFile.md) | function | 🟢 A | 93.3% | certified | 2027-01-20 |
 
 ---
 

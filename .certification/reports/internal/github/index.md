@@ -2,15 +2,14 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 B+ (89.7%)  
-**Units:** 2 · **Passing:** 2 / 2
+**Grade:** 🟢 B+ (89.4%)  
+**Units:** 1 · **Passing:** 1 / 1
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [pr_unsupported_test.go](pr_unsupported_test.go.md) | file | 🟢 B+ | 89.4% | certified | 2027-01-19 |
-| [workflows_test.go](workflows_test.go.md) | file | 🟢 A- | 90.0% | certified | 2027-01-19 |
+| [pr_unsupported_test.go](pr_unsupported_test.go.md) | file | 🟢 B+ | 89.4% | certified | 2027-01-20 |
 
 ---
 

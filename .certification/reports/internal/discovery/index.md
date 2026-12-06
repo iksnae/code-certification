@@ -2,15 +2,15 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 B+ (89.4%)  
+**Grade:** 🟢 B+ (89.7%)  
 **Units:** 2 · **Passing:** 2 / 2
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [NewAnalysisAdapter](analysis_adapter.go/NewAnalysisAdapter.md) | function | 🟢 B+ | 88.9% | certified | 2027-01-19 |
-| [detect_test.go](detect_test.go.md) | file | 🟢 A- | 90.0% | certified | 2027-01-19 |
+| [index_test.go](index_test.go.md) | file | 🟢 B+ | 89.4% | certified | 2027-01-20 |
+| [diff_test.go](diff_test.go.md) | file | 🟢 A- | 90.0% | certified | 2027-01-20 |
 
 ---
 
