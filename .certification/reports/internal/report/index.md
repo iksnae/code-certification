@@ -2,22 +2,25 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 B+ (89.3%)  
-**Units:** 9 · **Passing:** 9 / 9
+**Grade:** 🟢 A- (90.0%)  
+**Units:** 12 · **Passing:** 12 / 12
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [generateIndex](site.go/generateIndex.md) | function | 🟢 B | 85.0% | certified | 2027-01-20 |
-| [writeArchExecutiveSummary](architect_report.go/writeArchExecutiveSummary.md) | function | 🟢 B+ | 87.2% | certified | 2027-01-20 |
-| [writeArchPartIII](architect_report.go/writeArchPartIII.md) | function | 🟢 B+ | 87.2% | certified | 2027-01-20 |
-| [writeArchThinking](architect_report.go/writeArchThinking.md) | function | 🟢 B+ | 87.2% | certified | 2027-01-20 |
-| [explainStatus](detailed.go/explainStatus.md) | function | 🟢 B+ | 87.2% | certified | 2027-01-20 |
-| [unitPageData](site.go/unitPageData.md) | class | 🟢 A- | 90.0% | certified | 2027-01-20 |
-| [GenerateBadge](badge.go/GenerateBadge.md) | function | 🟢 A | 93.3% | certified | 2027-01-20 |
-| [dirOf](full.go/dirOf.md) | function | 🟢 A | 93.3% | certified | 2027-01-20 |
-| [generateUnitPages](site.go/generateUnitPages.md) | function | 🟢 A | 93.3% | certified | 2027-01-20 |
+| [writeArchCoupling](architect_report.go/writeArchCoupling.md) | function | 🟢 B+ | 87.2% | certified | 2027-01-21 |
+| [writeArchRiskMatrix](architect_report.go/writeArchRiskMatrix.md) | function | 🟢 B+ | 87.2% | certified | 2027-01-21 |
+| [site_templates.go](site_templates.go.md) | file | 🟢 B+ | 88.8% | certified | 2027-01-21 |
+| [unassessed_grade_test.go](unassessed_grade_test.go.md) | file | 🟢 B+ | 88.8% | certified | 2027-01-21 |
+| [ScoreKnown](site_search.go/ScoreKnown.md) | method | 🟢 B+ | 88.9% | certified | 2027-01-21 |
+| [report_tree_test.go](report_tree_test.go.md) | file | 🟢 B+ | 89.4% | certified | 2027-01-21 |
+| [Card](card.go/Card.md) | class | 🟢 A- | 90.0% | certified | 2027-01-21 |
+| [UnitReport](full.go/UnitReport.md) | class | 🟢 A- | 90.0% | certified | 2027-01-21 |
+| [issueRow](site.go/issueRow.md) | class | 🟢 A- | 90.0% | certified | 2027-01-21 |
+| [partitionByLanguage](card.go/partitionByLanguage.md) | function | 🟢 A | 93.3% | certified | 2027-01-21 |
+| [FormatFullMarkdown](full.go/FormatFullMarkdown.md) | function | 🟢 A | 93.3% | certified | 2027-01-21 |
+| [statusFromString](site.go/statusFromString.md) | function | 🟢 A | 93.3% | certified | 2027-01-21 |
 
 ---
 
