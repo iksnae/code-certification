@@ -3,18 +3,17 @@
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
 **Grade:** 🟢 A- (91.1%)  
-**Units:** 6 · **Passing:** 6 / 6
+**Units:** 5 · **Passing:** 5 / 5
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [DimensionScores](dimension.go/DimensionScores.md) | class | 🟢 A- | 90.0% | certified | 2027-01-22 |
-| [Grade](dimension.go/Grade.md) | class | 🟢 A- | 90.0% | certified | 2027-01-22 |
-| [Severity](evidence.go/Severity.md) | class | 🟢 A- | 90.0% | certified | 2027-01-22 |
-| [Unit](unit.go/Unit.md) | class | 🟢 A- | 90.0% | certified | 2027-01-22 |
-| [Language](unit.go/Language.md) | method | 🟢 A | 93.3% | certified | 2027-01-22 |
-| [Path](unit.go/Path.md) | method | 🟢 A | 93.3% | certified | 2027-01-22 |
+| [String](config.go/String.md) | method | 🟢 B+ | 88.9% | certified | 2027-01-23 |
+| [ExpiryConfig](config.go/ExpiryConfig.md) | class | 🟢 A- | 90.0% | certified | 2027-01-23 |
+| [ProviderConfig](config.go/ProviderConfig.md) | class | 🟢 A- | 90.0% | certified | 2027-01-23 |
+| [Language](unit.go/Language.md) | method | 🟢 A | 93.3% | certified | 2027-01-23 |
+| [ParseUnitTypeOrDefault](unit.go/ParseUnitTypeOrDefault.md) | function | 🟢 A | 93.3% | certified | 2027-01-23 |
 
 ---
 

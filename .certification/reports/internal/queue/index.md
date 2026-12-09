@@ -9,7 +9,7 @@
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [Enqueue](queue.go/Enqueue.md) | method | 🟢 A | 93.3% | certified | 2027-01-22 |
+| [Enqueue](queue.go/Enqueue.md) | method | 🟢 A | 93.3% | certified | 2027-01-23 |
 
 ---
 

@@ -2,15 +2,16 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 A- (91.1%)  
-**Units:** 2 · **Passing:** 2 / 2
+**Grade:** 🟢 B (84.8%)  
+**Units:** 3 · **Passing:** 3 / 3
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [validator_test.go](validator_test.go.md) | file | 🟢 A- | 90.0% | certified | 2027-01-22 |
-| [parseDimension](policy.go/parseDimension.md) | function | 🟢 A- | 92.2% | certified | 2027-01-22 |
+| [validate](loader.go/validate.md) | function | 🟢 B | 81.7% | certified | 2027-01-23 |
+| [FilterPolicyPacks](matcher.go/FilterPolicyPacks.md) | function | 🟢 B | 82.8% | certified | 2027-01-23 |
+| [validator_test.go](validator_test.go.md) | file | 🟢 A- | 90.0% | certified | 2027-01-23 |
 
 ---
 
