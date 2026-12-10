@@ -2,17 +2,15 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 A- (90.4%)  
-**Units:** 4 · **Passing:** 4 / 4
+**Grade:** 🟢 B (85.3%)  
+**Units:** 2 · **Passing:** 2 / 2
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [Diff](index.go/Diff.md) | function | 🟢 B+ | 88.9% | certified | 2027-01-23 |
-| [index_test.go](index_test.go.md) | file | 🟢 B+ | 89.4% | certified | 2027-01-23 |
-| [TSAdapter](ts_adapter.go/TSAdapter.md) | class | 🟢 A- | 90.0% | certified | 2027-01-23 |
-| [symbolToUnitType](analysis_adapter.go/symbolToUnitType.md) | method | 🟢 A | 93.3% | certified | 2027-01-23 |
+| [Scan](generic.go/Scan.md) | method | 🟢 B | 81.7% | certified | 2027-01-24 |
+| [NewGoAdapter](go_adapter.go/NewGoAdapter.md) | function | 🟢 B+ | 88.9% | certified | 2027-01-24 |
 
 ---
 
