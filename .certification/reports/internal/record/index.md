@@ -2,15 +2,16 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 A (93.3%)  
-**Units:** 2 · **Passing:** 2 / 2
+**Grade:** 🟢 A- (92.0%)  
+**Units:** 3 · **Passing:** 3 / 3
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [historyPathFor](store.go/historyPathFor.md) | method | 🟢 A | 93.3% | certified | 2027-01-25 |
-| [mapToDimensions](store.go/mapToDimensions.md) | function | 🟢 A | 93.3% | certified | 2027-01-25 |
+| [ListAll](store.go/ListAll.md) | method | 🟢 B+ | 89.4% | certified | 2027-01-26 |
+| [Save](store.go/Save.md) | method | 🟢 A | 93.3% | certified | 2027-01-26 |
+| [runsPath](store.go/runsPath.md) | method | 🟢 A | 93.3% | certified | 2027-01-26 |
 
 ---
 

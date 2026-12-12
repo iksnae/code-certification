@@ -2,20 +2,15 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 A- (90.3%)  
-**Units:** 7 · **Passing:** 7 / 7
+**Grade:** 🟢 A- (91.1%)  
+**Units:** 2 · **Passing:** 2 / 2
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [RemainingAt](expiry.go/RemainingAt.md) | method | 🟢 B+ | 88.9% | certified | 2027-01-25 |
-| [ExpiryConfig](config.go/ExpiryConfig.md) | class | 🟢 A- | 90.0% | certified | 2027-01-25 |
-| [PolicyConfig](config.go/PolicyConfig.md) | class | 🟢 A- | 90.0% | certified | 2027-01-25 |
-| [ProviderConfig](config.go/ProviderConfig.md) | class | 🟢 A- | 90.0% | certified | 2027-01-25 |
-| [config_test.go](config_test.go.md) | file | 🟢 A- | 90.0% | certified | 2027-01-25 |
-| [OverrideAction](override.go/OverrideAction.md) | class | 🟢 A- | 90.0% | certified | 2027-01-25 |
-| [WithUnassessedVerdict](record.go/WithUnassessedVerdict.md) | method | 🟢 A | 93.3% | certified | 2027-01-25 |
+| [Severity](evidence.go/Severity.md) | class | 🟢 A- | 90.0% | certified | 2027-01-26 |
+| [ParseStatus](record.go/ParseStatus.md) | function | 🟢 A- | 92.2% | certified | 2027-01-26 |
 
 ---
 
