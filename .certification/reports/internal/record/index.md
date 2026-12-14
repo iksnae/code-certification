@@ -2,16 +2,16 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 B+ (89.9%)  
+**Grade:** 🟢 A- (92.2%)  
 **Units:** 3 · **Passing:** 3 / 3
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [Store](store.go/Store.md) | class | 🟢 B | 86.2% | certified | 2027-01-27 |
-| [store_grade_test.go](store_grade_test.go.md) | file | 🟢 A- | 90.0% | certified | 2027-01-27 |
-| [evidenceFromJSON](store.go/evidenceFromJSON.md) | function | 🟢 A | 93.3% | certified | 2027-01-27 |
+| [store_grade_test.go](store_grade_test.go.md) | file | 🟢 A- | 90.0% | certified | 2027-01-28 |
+| [fromJSON](store.go/fromJSON.md) | function | 🟢 A | 93.3% | certified | 2027-01-28 |
+| [unsupportedFromJSON](store.go/unsupportedFromJSON.md) | function | 🟢 A | 93.3% | certified | 2027-01-28 |
 
 ---
 

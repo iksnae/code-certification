@@ -2,16 +2,18 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 A- (91.9%)  
-**Units:** 3 · **Passing:** 3 / 3
+**Grade:** 🟢 A- (90.2%)  
+**Units:** 5 · **Passing:** 5 / 5
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [UnitType](unit.go/UnitType.md) | class | 🟢 A- | 90.0% | certified | 2027-01-27 |
-| [ParseSeverity](evidence.go/ParseSeverity.md) | function | 🟢 A- | 92.2% | certified | 2027-01-27 |
-| [Symbol](unit.go/Symbol.md) | method | 🟢 A | 93.3% | certified | 2027-01-27 |
+| [String](override.go/String.md) | method | 🟢 B+ | 88.9% | certified | 2027-01-28 |
+| [ModelAssignments](config.go/ModelAssignments.md) | class | 🟢 A- | 90.0% | certified | 2027-01-28 |
+| [ScheduleConfig](config.go/ScheduleConfig.md) | class | 🟢 A- | 90.0% | certified | 2027-01-28 |
+| [UnitType](unit.go/UnitType.md) | class | 🟢 A- | 90.0% | certified | 2027-01-28 |
+| [ParseEvidenceKind](evidence.go/ParseEvidenceKind.md) | function | 🟢 A- | 92.2% | certified | 2027-01-28 |
 
 ---
 

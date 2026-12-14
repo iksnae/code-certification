@@ -2,15 +2,15 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 B+ (87.5%)  
+**Grade:** 🟢 B+ (88.1%)  
 **Units:** 2 · **Passing:** 2 / 2
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [checkEnvironment](doctor.go/checkEnvironment.md) | method | 🟢 B | 86.1% | certified | 2027-01-27 |
-| [NextStep](onboard.go/NextStep.md) | method | 🟢 B+ | 88.9% | certified | 2027-01-27 |
+| [groupTitle](doctor.go/groupTitle.md) | function | 🟢 B | 86.1% | certified | 2027-01-28 |
+| [OnboardStep](onboard.go/OnboardStep.md) | class | 🟢 A- | 90.0% | certified | 2027-01-28 |
 
 ---
 
