@@ -2,15 +2,20 @@
 
 [← All Packages](../../../index.md) · [← Report Card](../../../../REPORT_CARD.md)
 
-**Grade:** 🟢 A- (92.5%)  
-**Units:** 2 · **Passing:** 2 / 2
+**Grade:** 🟢 A- (92.1%)  
+**Units:** 7 · **Passing:** 7 / 7
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [constructor](DashboardPanel.ts/constructor.md) | method | 🟢 A- | 92.5% | certified | 2027-01-28 |
-| [renderHTML](DashboardPanel.ts/renderHTML.md) | method | 🟢 A- | 92.5% | certified | 2027-01-28 |
+| [DashboardPanel](DashboardPanel.ts/DashboardPanel.md) | class | 🟢 A- | 90.0% | certified | 2027-01-29 |
+| [computeDeepMetrics](DashboardPanel.ts/computeDeepMetrics.md) | method | 🟢 A- | 92.5% | certified | 2027-01-29 |
+| [constructor](DashboardPanel.ts/constructor.md) | method | 🟢 A- | 92.5% | certified | 2027-01-29 |
+| [createOrShow](DashboardPanel.ts/createOrShow.md) | method | 🟢 A- | 92.5% | certified | 2027-01-29 |
+| [renderEmpty](DashboardPanel.ts/renderEmpty.md) | method | 🟢 A- | 92.5% | certified | 2027-01-29 |
+| [renderHTML](DashboardPanel.ts/renderHTML.md) | method | 🟢 A- | 92.5% | certified | 2027-01-29 |
+| [update](DashboardPanel.ts/update.md) | method | 🟢 A- | 92.5% | certified | 2027-01-29 |
 
 ---
 
