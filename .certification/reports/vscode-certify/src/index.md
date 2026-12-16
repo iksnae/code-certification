@@ -2,17 +2,16 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 A- (90.9%)  
-**Units:** 4 · **Passing:** 4 / 4
+**Grade:** 🟢 A- (91.0%)  
+**Units:** 3 · **Passing:** 3 / 3
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [RunResult](certifyBinary.ts/RunResult.md) | class | 🟢 B | 85.6% | certified | 2027-01-29 |
-| [architectReviewPath](dataLoader.ts/architectReviewPath.md) | method | 🟢 A- | 91.9% | certified | 2027-01-29 |
-| [parseArchitectMeta](dataLoader.ts/parseArchitectMeta.md) | function | 🟢 A | 93.1% | certified | 2027-01-29 |
-| [createStatusBarItem](statusBar.ts/createStatusBarItem.md) | function | 🟢 A | 93.1% | certified | 2027-01-29 |
+| [RecordJSON](types.ts/RecordJSON.md) | class | 🟢 A- | 90.0% | certified | 2027-01-30 |
+| [UnitReport](types.ts/UnitReport.md) | class | 🟢 A- | 90.0% | certified | 2027-01-30 |
+| [computeGrade](dataLoader.ts/computeGrade.md) | function | 🟢 A | 93.1% | certified | 2027-01-30 |
 
 ---
 

@@ -2,17 +2,16 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 B+ (89.7%)  
-**Units:** 4 · **Passing:** 4 / 4
+**Grade:** 🟢 A- (90.2%)  
+**Units:** 3 · **Passing:** 3 / 3
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [IsGlobal](policy.go/IsGlobal.md) | method | 🟢 B+ | 88.9% | certified | 2027-01-29 |
-| [RateLimitConfig](config.go/RateLimitConfig.md) | class | 🟢 A- | 90.0% | certified | 2027-01-29 |
-| [Severity](evidence.go/Severity.md) | class | 🟢 A- | 90.0% | certified | 2027-01-29 |
-| [ExpiryWindow](expiry.go/ExpiryWindow.md) | class | 🟢 A- | 90.0% | certified | 2027-01-29 |
+| [Duration](expiry.go/Duration.md) | method | 🟢 B+ | 88.9% | certified | 2027-01-30 |
+| [evidence_test.go](evidence_test.go.md) | file | 🟢 B+ | 89.4% | certified | 2027-01-30 |
+| [ParseUnitType](unit.go/ParseUnitType.md) | function | 🟢 A- | 92.2% | certified | 2027-01-30 |
 
 ---
 
