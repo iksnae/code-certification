@@ -9,7 +9,7 @@
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [rawOverride](loader.go/rawOverride.md) | class | 🟢 A- | 90.0% | certified | 2027-01-31 |
+| [rawOverride](loader.go/rawOverride.md) | class | 🟢 A- | 90.0% | certified | 2027-02-01 |
 
 ---
 
