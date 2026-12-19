@@ -2,15 +2,16 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 B+ (89.4%)  
-**Units:** 2 · **Passing:** 2 / 2
+**Grade:** 🟢 A- (90.0%)  
+**Units:** 3 · **Passing:** 3 / 3
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [String](unit.go/String.md) | method | 🟢 B+ | 88.9% | certified | 2027-02-01 |
-| [ExpiryConfig](config.go/ExpiryConfig.md) | class | 🟢 A- | 90.0% | certified | 2027-02-01 |
+| [ExpiryConfig](config.go/ExpiryConfig.md) | class | 🟢 A- | 90.0% | certified | 2027-02-02 |
+| [IssueConfig](config.go/IssueConfig.md) | class | 🟢 A- | 90.0% | certified | 2027-02-02 |
+| [DimensionWeights](dimension.go/DimensionWeights.md) | class | 🟢 A- | 90.0% | certified | 2027-02-02 |
 
 ---
 
