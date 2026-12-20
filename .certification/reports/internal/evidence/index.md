@@ -2,16 +2,18 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 B (85.6%)  
-**Units:** 3 · **Passing:** 3 / 3
+**Grade:** 🟢 B (86.7%)  
+**Units:** 5 · **Passing:** 5 / 5
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [ToolExecutor](executor.go/ToolExecutor.md) | class | 🟢 B | 81.9% | certified | 2027-02-02 |
-| [eslintMsg](tools.go/eslintMsg.md) | class | 🟢 B | 85.6% | certified | 2027-02-02 |
-| [LintFindings](executor.go/LintFindings.md) | method | 🟢 B+ | 89.4% | certified | 2027-02-02 |
+| [ParseCargoTestOutput](tools.go/ParseCargoTestOutput.md) | function | 🟢 B | 80.0% | certified | 2027-02-03 |
+| [coberturaReport](tools.go/coberturaReport.md) | class | 🟢 B | 85.6% | certified | 2027-02-03 |
+| [countNakedReturns](structural.go/countNakedReturns.md) | function | 🟢 B+ | 87.2% | certified | 2027-02-03 |
+| [walkNested](structural.go/walkNested.md) | function | 🟢 B+ | 87.2% | certified | 2027-02-03 |
+| [AttributeLintToFile](attribution.go/AttributeLintToFile.md) | function | 🟢 A | 93.3% | certified | 2027-02-03 |
 
 ---
 

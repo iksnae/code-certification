@@ -3,15 +3,16 @@
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
 **Grade:** 🟢 A- (90.0%)  
-**Units:** 3 · **Passing:** 3 / 3
+**Units:** 4 · **Passing:** 4 / 4
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [ExpiryConfig](config.go/ExpiryConfig.md) | class | 🟢 A- | 90.0% | certified | 2027-02-02 |
-| [IssueConfig](config.go/IssueConfig.md) | class | 🟢 A- | 90.0% | certified | 2027-02-02 |
-| [DimensionWeights](dimension.go/DimensionWeights.md) | class | 🟢 A- | 90.0% | certified | 2027-02-02 |
+| [ScopeConfig](config.go/ScopeConfig.md) | class | 🟢 A- | 90.0% | certified | 2027-02-03 |
+| [Evidence](evidence.go/Evidence.md) | class | 🟢 A- | 90.0% | certified | 2027-02-03 |
+| [Status](record.go/Status.md) | class | 🟢 A- | 90.0% | certified | 2027-02-03 |
+| [UnitType](unit.go/UnitType.md) | class | 🟢 A- | 90.0% | certified | 2027-02-03 |
 
 ---
 

@@ -2,18 +2,19 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 A- (90.6%)  
-**Units:** 5 · **Passing:** 5 / 5
+**Grade:** 🟢 A- (90.5%)  
+**Units:** 6 · **Passing:** 6 / 6
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [FormatUnitMarkdown](unit_report.go/FormatUnitMarkdown.md) | function | 🟢 B | 86.1% | certified | 2027-02-02 |
-| [Badge](badge.go/Badge.md) | class | 🟢 A- | 90.0% | certified | 2027-02-02 |
-| [partition_test.go](partition_test.go.md) | file | 🟢 A- | 90.0% | certified | 2027-02-02 |
-| [computeDeltaDisplay](architect_report.go/computeDeltaDisplay.md) | function | 🟢 A | 93.3% | certified | 2027-02-02 |
-| [badgeColor](badge.go/badgeColor.md) | function | 🟢 A | 93.3% | certified | 2027-02-02 |
+| [site_test.go](site_test.go.md) | file | 🟢 B+ | 88.8% | certified | 2027-02-03 |
+| [FormatUnitPopulation](card.go/FormatUnitPopulation.md) | function | 🟢 B+ | 88.9% | certified | 2027-02-03 |
+| [mixed_denominator_test.go](mixed_denominator_test.go.md) | file | 🟢 B+ | 89.4% | certified | 2027-02-03 |
+| [partition_test.go](partition_test.go.md) | file | 🟢 A- | 90.0% | certified | 2027-02-03 |
+| [buildUnitNavMaps](site.go/buildUnitNavMaps.md) | function | 🟢 A- | 92.8% | certified | 2027-02-03 |
+| [gradeCSSClass](site.go/gradeCSSClass.md) | function | 🟢 A | 93.3% | certified | 2027-02-03 |
 
 ---
 
