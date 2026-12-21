@@ -3,14 +3,13 @@
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
 **Grade:** 🟢 A- (90.0%)  
-**Units:** 2 · **Passing:** 2 / 2
+**Units:** 1 · **Passing:** 1 / 1
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [GRADE_COLORS](constants.ts/GRADE_COLORS.md) | function | 🟢 A- | 90.0% | certified | 2027-02-03 |
-| [SubmoduleInfo](types.ts/SubmoduleInfo.md) | class | 🟢 A- | 90.0% | certified | 2027-02-03 |
+| [GRADE_COLORS](constants.ts/GRADE_COLORS.md) | function | 🟢 A- | 90.0% | certified | 2027-02-04 |
 
 ---
 
