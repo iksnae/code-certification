@@ -2,20 +2,23 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 B+ (88.1%)  
-**Units:** 7 · **Passing:** 7 / 7
+**Grade:** 🟢 A- (91.1%)  
+**Units:** 10 · **Passing:** 10 / 10
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [formatCondensedSubmodule](workspace_snapshot.go/formatCondensedSubmodule.md) | function | 🟢 B | 83.3% | certified | 2027-02-05 |
-| [Execute](stage_deep.go/Execute.md) | method | 🟢 B | 85.0% | certified | 2027-02-05 |
-| [ModelFor](router.go/ModelFor.md) | method | 🟢 B+ | 88.9% | certified | 2027-02-05 |
-| [GatherContext](architect.go/GatherContext.md) | function | 🟢 B+ | 89.4% | certified | 2027-02-05 |
-| [CoverageAggregates](architect_snapshot.go/CoverageAggregates.md) | class | 🟢 A- | 90.0% | certified | 2027-02-05 |
-| [APIError](openrouter.go/APIError.md) | class | 🟢 A- | 90.0% | certified | 2027-02-05 |
-| [Stage](stage.go/Stage.md) | class | 🟢 A- | 90.0% | certified | 2027-02-05 |
+| [resolveReplacePath](workspace_snapshot.go/resolveReplacePath.md) | function | 🟢 B+ | 89.4% | certified | 2027-02-06 |
+| [ProjectContext](architect.go/ProjectContext.md) | class | 🟢 A- | 90.0% | certified | 2027-02-06 |
+| [APIError](openrouter.go/APIError.md) | class | 🟢 A- | 90.0% | certified | 2027-02-06 |
+| [ScoringResponse](schemas.go/ScoringResponse.md) | class | 🟢 A- | 90.0% | certified | 2027-02-06 |
+| [ChatRequest](types.go/ChatRequest.md) | class | 🟢 A- | 90.0% | certified | 2027-02-06 |
+| [Usage](types.go/Usage.md) | class | 🟢 A- | 90.0% | certified | 2027-02-06 |
+| [runPhase](architect_review.go/runPhase.md) | method | 🟢 A- | 91.1% | certified | 2027-02-06 |
+| [ArchitectPhaseNames](architect_prompts.go/ArchitectPhaseNames.md) | function | 🟢 A | 93.3% | certified | 2027-02-06 |
+| [probeLocal](providers.go/probeLocal.md) | function | 🟢 A | 93.3% | certified | 2027-02-06 |
+| [ToPrescreenEvidence](reviewer.go/ToPrescreenEvidence.md) | method | 🟢 A | 93.3% | certified | 2027-02-06 |
 
 ---
 

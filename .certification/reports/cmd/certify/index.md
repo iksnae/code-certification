@@ -2,16 +2,17 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 B (85.9%)  
-**Units:** 3 · **Passing:** 3 / 3
+**Grade:** 🟢 B+ (87.5%)  
+**Units:** 4 · **Passing:** 4 / 4
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [runWorkspaceCertify](certify_cmd.go/runWorkspaceCertify.md) | function | 🟢 B | 83.3% | certified | 2027-02-05 |
-| [getCertifyFlags](certify_cmd.go/getCertifyFlags.md) | function | 🟢 B+ | 87.2% | certified | 2027-02-05 |
-| [flagInt](root.go/flagInt.md) | function | 🟢 B+ | 87.2% | certified | 2027-02-05 |
+| [runWorkspaceReport](report_cmd.go/runWorkspaceReport.md) | function | 🟢 B | 80.6% | certified | 2027-02-06 |
+| [bindVersionInfo](version.go/bindVersionInfo.md) | function | 🟢 B+ | 89.4% | certified | 2027-02-06 |
+| [assessed](certify_cmd.go/assessed.md) | method | 🟢 B+ | 90.0% | certified | 2027-02-06 |
+| [runTally](certify_cmd.go/runTally.md) | class | 🟢 A- | 90.0% | certified | 2027-02-06 |
 
 ---
 

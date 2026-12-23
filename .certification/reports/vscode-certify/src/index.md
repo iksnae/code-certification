@@ -2,18 +2,17 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 A- (91.4%)  
-**Units:** 5 · **Passing:** 5 / 5
+**Grade:** 🟢 A- (91.2%)  
+**Units:** 4 · **Passing:** 4 / 4
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [LanguageDetail](types.ts/LanguageDetail.md) | class | 🟢 A- | 90.0% | certified | 2027-02-05 |
-| [ProviderPreset](types.ts/ProviderPreset.md) | class | 🟢 A- | 90.0% | certified | 2027-02-05 |
-| [constructor](dataLoader.ts/constructor.md) | method | 🟢 A- | 91.9% | certified | 2027-02-05 |
-| [discoverSubmodules](dataLoader.ts/discoverSubmodules.md) | method | 🟢 A- | 91.9% | certified | 2027-02-05 |
-| [ensureBinary](extension.ts/ensureBinary.md) | function | 🟢 A | 93.1% | certified | 2027-02-05 |
+| [ProviderPreset](types.ts/ProviderPreset.md) | class | 🟢 A- | 90.0% | certified | 2027-02-06 |
+| [UnitReport](types.ts/UnitReport.md) | class | 🟢 A- | 90.0% | certified | 2027-02-06 |
+| [hasArchitectReview](dataLoader.ts/hasArchitectReview.md) | method | 🟢 A- | 91.9% | certified | 2027-02-06 |
+| [parseArchitectMeta](dataLoader.ts/parseArchitectMeta.md) | function | 🟢 A | 93.1% | certified | 2027-02-06 |
 
 ---
 
