@@ -2,15 +2,15 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 A- (91.9%)  
+**Grade:** 🟢 A- (90.0%)  
 **Units:** 2 · **Passing:** 2 / 2
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [hasArchitectReview](dataLoader.ts/hasArchitectReview.md) | method | 🟢 A- | 91.9% | certified | 2027-02-08 |
-| [startWatching](dataLoader.ts/startWatching.md) | method | 🟢 A- | 91.9% | certified | 2027-02-08 |
+| [IndexEntry](types.ts/IndexEntry.md) | class | 🟢 A- | 90.0% | certified | 2027-02-09 |
+| [ProviderConfig](types.ts/ProviderConfig.md) | class | 🟢 A- | 90.0% | certified | 2027-02-09 |
 
 ---
 

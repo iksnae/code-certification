@@ -9,7 +9,7 @@
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [parseAction](loader.go/parseAction.md) | function | 🟢 A- | 92.2% | certified | 2027-02-08 |
+| [parseAction](loader.go/parseAction.md) | function | 🟢 A- | 92.2% | certified | 2027-02-09 |
 
 ---
 
