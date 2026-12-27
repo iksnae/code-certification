@@ -2,15 +2,17 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 A- (90.0%)  
-**Units:** 2 · **Passing:** 2 / 2
+**Grade:** 🟢 B+ (89.6%)  
+**Units:** 4 · **Passing:** 4 / 4
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [AnalyzerConfig](config.go/AnalyzerConfig.md) | class | 🟢 A- | 90.0% | certified | 2027-02-09 |
-| [Evidence](evidence.go/Evidence.md) | class | 🟢 A- | 90.0% | certified | 2027-02-09 |
+| [GenerateRunID](record.go/GenerateRunID.md) | function | 🟢 B+ | 87.2% | certified | 2027-02-10 |
+| [String](dimension.go/String.md) | method | 🟢 B+ | 88.9% | certified | 2027-02-10 |
+| [Status](record.go/Status.md) | class | 🟢 A- | 90.0% | certified | 2027-02-10 |
+| [ParseUnitType](unit.go/ParseUnitType.md) | function | 🟢 A- | 92.2% | certified | 2027-02-10 |
 
 ---
 

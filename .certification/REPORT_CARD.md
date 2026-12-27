@@ -1,10 +1,10 @@
 # 🟢 Certify — Report Card
 
 **Repository:** `iksnae/code-certification`
-**Commit:** `89a2b0dec`
-**Generated:** 2026-12-26T08:01:24
+**Commit:** `9b80d8f64`
+**Generated:** 2026-12-27T08:02:15
 
-## 🟢 Overall: B+ (89.3%)
+## 🟢 Overall: B+ (89.4%)
 
 | Metric | Value |
 |--------|-------|
@@ -19,38 +19,40 @@
 
 | Grade | Count | % |
 |-------|-------|---|
-| A | 12 | 24.0% |
-| A- | 12 | 24.0% |
-| B+ | 18 | 36.0% |
+| A | 8 | 16.0% |
+| A- | 20 | 40.0% |
+| B+ | 14 | 28.0% |
 | B | 8 | 16.0% |
 
 ### By Language
 
 | Language | Units | Grade | Score |
 |----------|-------|-------|-------|
-| go | 48 | 🟢 B+ | 89.3% |
-| ts | 2 | 🟢 A- | 90.0% |
+| go | 42 | 🟢 B+ | 89.2% |
+| ts | 8 | 🟢 A- | 90.7% |
 
 ### Packages
 
 | Package | Units | Grade | Score |
 |---------|------:|:-----:|------:|
-| [cmd/certify](reports/cmd/certify/index.md) | 1 | 🟢 B+ | 90.0% |
-| [internal/agent](reports/internal/agent/index.md) | 12 | 🟢 A- | 90.7% |
-| [internal/analysis](reports/internal/analysis/index.md) | 4 | 🟢 B+ | 87.5% |
-| [internal/config](reports/internal/config/index.md) | 1 | 🟢 A- | 90.0% |
-| [internal/discovery](reports/internal/discovery/index.md) | 1 | 🟢 A | 93.3% |
-| [internal/doctor](reports/internal/doctor/index.md) | 2 | 🟢 B | 84.0% |
-| [internal/domain](reports/internal/domain/index.md) | 2 | 🟢 A- | 90.0% |
-| [internal/engine](reports/internal/engine/index.md) | 3 | 🟢 B | 84.4% |
-| [internal/evidence](reports/internal/evidence/index.md) | 3 | 🟢 B+ | 88.9% |
-| [internal/override](reports/internal/override/index.md) | 1 | 🟢 A- | 92.2% |
-| [internal/policy](reports/internal/policy/index.md) | 1 | 🟢 B | 81.7% |
-| [internal/queue](reports/internal/queue/index.md) | 3 | 🟢 A- | 90.4% |
-| [internal/record](reports/internal/record/index.md) | 4 | 🟢 B+ | 89.6% |
-| [internal/report](reports/internal/report/index.md) | 9 | 🟢 B+ | 89.9% |
-| [internal/workspace](reports/internal/workspace/index.md) | 1 | 🟢 A | 93.3% |
-| [vscode-certify/src](reports/vscode-certify/src/index.md) | 2 | 🟢 A- | 90.0% |
+| [cmd/certify](reports/cmd/certify/index.md) | 2 | 🟢 B+ | 88.6% |
+| [internal/agent](reports/internal/agent/index.md) | 11 | 🟢 A- | 90.4% |
+| [internal/analysis](reports/internal/analysis/index.md) | 8 | 🟢 B+ | 87.4% |
+| [internal/analysis/lsp](reports/internal/analysis/lsp/index.md) | 1 | 🟢 B | 85.6% |
+| [internal/config](reports/internal/config/index.md) | 1 | 🟢 B+ | 88.3% |
+| [internal/discovery](reports/internal/discovery/index.md) | 1 | 🟢 A- | 90.0% |
+| [internal/doctor](reports/internal/doctor/index.md) | 1 | 🟢 A- | 90.0% |
+| [internal/domain](reports/internal/domain/index.md) | 4 | 🟢 B+ | 89.6% |
+| [internal/evidence](reports/internal/evidence/index.md) | 2 | 🟢 B+ | 89.2% |
+| [internal/expiry](reports/internal/expiry/index.md) | 1 | 🟢 A- | 90.0% |
+| [internal/github](reports/internal/github/index.md) | 2 | 🟢 B+ | 89.7% |
+| [internal/language_tiers](reports/internal/language_tiers/index.md) | 1 | 🟢 B+ | 89.4% |
+| [internal/policy](reports/internal/policy/index.md) | 1 | 🟢 A | 93.3% |
+| [internal/report](reports/internal/report/index.md) | 5 | 🟢 B+ | 88.5% |
+| [internal/workspace](reports/internal/workspace/index.md) | 1 | 🟢 B+ | 89.4% |
+| [vscode-certify/src](reports/vscode-certify/src/index.md) | 6 | 🟢 A- | 90.6% |
+| [vscode-certify/src/codeLens](reports/vscode-certify/src/codeLens/index.md) | 1 | 🟢 B+ | 88.8% |
+| [vscode-certify/src/diagnostics](reports/vscode-certify/src/diagnostics/index.md) | 1 | 🟢 A | 93.1% |
 
 ---
 
