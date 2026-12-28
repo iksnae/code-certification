@@ -2,17 +2,14 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 B+ (89.6%)  
-**Units:** 4 · **Passing:** 4 / 4
+**Grade:** 🟢 B+ (88.9%)  
+**Units:** 1 · **Passing:** 1 / 1
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [GenerateRunID](record.go/GenerateRunID.md) | function | 🟢 B+ | 87.2% | certified | 2027-02-10 |
-| [String](dimension.go/String.md) | method | 🟢 B+ | 88.9% | certified | 2027-02-10 |
-| [Status](record.go/Status.md) | class | 🟢 A- | 90.0% | certified | 2027-02-10 |
-| [ParseUnitType](unit.go/ParseUnitType.md) | function | 🟢 A- | 92.2% | certified | 2027-02-10 |
+| [String](unit.go/String.md) | method | 🟢 B+ | 88.9% | certified | 2027-02-11 |
 
 ---
 
