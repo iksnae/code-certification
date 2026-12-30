@@ -2,15 +2,17 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 B+ (89.7%)  
-**Units:** 2 · **Passing:** 2 / 2
+**Grade:** 🟢 A- (90.4%)  
+**Units:** 4 · **Passing:** 4 / 4
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [dimension_test.go](dimension_test.go.md) | file | 🟢 B+ | 89.4% | certified | 2027-02-12 |
-| [EvidenceKind](evidence.go/EvidenceKind.md) | class | 🟢 A- | 90.0% | certified | 2027-02-12 |
+| [String](evidence.go/String.md) | method | 🟢 B+ | 88.9% | certified | 2027-02-13 |
+| [dimension_test.go](dimension_test.go.md) | file | 🟢 B+ | 89.4% | certified | 2027-02-13 |
+| [expiry_test.go](expiry_test.go.md) | file | 🟢 A- | 90.0% | certified | 2027-02-13 |
+| [AllDimensions](dimension.go/AllDimensions.md) | function | 🟢 A | 93.3% | certified | 2027-02-13 |
 
 ---
 

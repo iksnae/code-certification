@@ -2,19 +2,19 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 A- (90.6%)  
+**Grade:** 🟢 B+ (88.6%)  
 **Units:** 6 · **Passing:** 6 / 6
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [formatCoverageMetrics](architect.go/formatCoverageMetrics.md) | function | 🟢 B+ | 87.2% | certified | 2027-02-12 |
-| [findMatchingSubmodule](workspace_snapshot.go/findMatchingSubmodule.md) | function | 🟢 B+ | 89.4% | certified | 2027-02-12 |
-| [ArchRoadItem](architect_review.go/ArchRoadItem.md) | class | 🟢 A- | 90.0% | certified | 2027-02-12 |
-| [prompts_test.go](prompts_test.go.md) | file | 🟢 A- | 90.0% | certified | 2027-02-12 |
-| [extractQuotedImport](architect_snapshot.go/extractQuotedImport.md) | function | 🟢 A | 93.3% | certified | 2027-02-12 |
-| [FormatDeepObservations](stage_deep.go/FormatDeepObservations.md) | function | 🟢 A | 93.3% | certified | 2027-02-12 |
+| [Get](prompts.go/Get.md) | method | 🟢 B | 83.9% | certified | 2027-02-13 |
+| [WorkspaceArchSnapshot](workspace_snapshot.go/WorkspaceArchSnapshot.md) | class | 🟢 B | 85.6% | certified | 2027-02-13 |
+| [NewReviewStage](stage.go/NewReviewStage.md) | function | 🟢 B+ | 88.9% | certified | 2027-02-13 |
+| [openAIModel](models.go/openAIModel.md) | class | 🟢 A- | 90.0% | certified | 2027-02-13 |
+| [Strategy](pipeline.go/Strategy.md) | class | 🟢 A- | 90.0% | certified | 2027-02-13 |
+| [ListModels](models.go/ListModels.md) | function | 🟢 A | 93.3% | certified | 2027-02-13 |
 
 ---
 

@@ -2,14 +2,15 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 A- (92.2%)  
-**Units:** 1 · **Passing:** 1 / 1
+**Grade:** 🟢 A- (91.1%)  
+**Units:** 2 · **Passing:** 2 / 2
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [LoadDir](loader.go/LoadDir.md) | function | 🟢 A- | 92.2% | certified | 2027-02-12 |
+| [loader_test.go](loader_test.go.md) | file | 🟢 A- | 90.0% | certified | 2027-02-13 |
+| [LoadDir](loader.go/LoadDir.md) | function | 🟢 A- | 92.2% | certified | 2027-02-13 |
 
 ---
 

@@ -2,14 +2,17 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 B+ (87.2%)  
-**Units:** 1 · **Passing:** 1 / 1
+**Grade:** 🟢 B (86.8%)  
+**Units:** 4 · **Passing:** 4 / 4
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [flagString](root.go/flagString.md) | function | 🟢 B+ | 87.2% | certified | 2027-02-12 |
+| [processQueue](certify_cmd.go/processQueue.md) | method | 🟢 B | 81.7% | certified | 2027-02-13 |
+| [bindInitFlags](init_cmd.go/bindInitFlags.md) | function | 🟢 B | 86.1% | certified | 2027-02-13 |
+| [report_cmd_test.go](report_cmd_test.go.md) | file | 🟢 B+ | 89.4% | certified | 2027-02-13 |
+| [cli_test.go](cli_test.go.md) | file | 🟢 A- | 90.0% | certified | 2027-02-13 |
 
 ---
 
