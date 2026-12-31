@@ -9,7 +9,7 @@
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [applyPreset](settingsSync.ts/applyPreset.md) | function | 🟢 A | 93.1% | certified | 2027-02-13 |
+| [applyPreset](settingsSync.ts/applyPreset.md) | function | 🟢 A | 93.1% | certified | 2027-02-14 |
 
 ---
 
