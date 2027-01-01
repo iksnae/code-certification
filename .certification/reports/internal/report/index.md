@@ -2,18 +2,20 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 B+ (89.4%)  
-**Units:** 5 · **Passing:** 5 / 5
+**Grade:** 🟢 A- (91.5%)  
+**Units:** 7 · **Passing:** 7 / 7
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [writeArchErrors](architect_report.go/writeArchErrors.md) | function | 🟢 B+ | 87.2% | certified | 2027-02-14 |
-| [explainStatus](detailed.go/explainStatus.md) | function | 🟢 B+ | 87.2% | certified | 2027-02-14 |
-| [mixed_denominator_test.go](mixed_denominator_test.go.md) | file | 🟢 B+ | 89.4% | certified | 2027-02-14 |
-| [stored_records_test.go](stored_records_test.go.md) | file | 🟢 A- | 90.0% | certified | 2027-02-14 |
-| [shortFile](full.go/shortFile.md) | function | 🟢 A | 93.3% | certified | 2027-02-14 |
+| [writeArchRoadmap](architect_report.go/writeArchRoadmap.md) | function | 🟢 B+ | 87.2% | certified | 2027-02-15 |
+| [gradeRow](site.go/gradeRow.md) | class | 🟢 A- | 90.0% | certified | 2027-02-15 |
+| [stored_records_test.go](stored_records_test.go.md) | file | 🟢 A- | 90.0% | certified | 2027-02-15 |
+| [findHighestRisk](detailed.go/findHighestRisk.md) | function | 🟢 A | 93.3% | certified | 2027-02-15 |
+| [grade](report_tree.go/grade.md) | method | 🟢 A | 93.3% | certified | 2027-02-15 |
+| [statusFromString](site.go/statusFromString.md) | function | 🟢 A | 93.3% | certified | 2027-02-15 |
+| [formatDate](unit_report.go/formatDate.md) | function | 🟢 A | 93.3% | certified | 2027-02-15 |
 
 ---
 

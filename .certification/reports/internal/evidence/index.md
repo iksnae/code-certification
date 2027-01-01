@@ -2,16 +2,16 @@
 
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
-**Grade:** 🟢 B (86.5%)  
+**Grade:** 🟢 B+ (88.4%)  
 **Units:** 3 · **Passing:** 3 / 3
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [HasPackageJSON](executor.go/HasPackageJSON.md) | method | 🟢 B | 85.0% | certified | 2027-02-14 |
-| [eslintJSONOutput](tools.go/eslintJSONOutput.md) | class | 🟢 B | 85.6% | certified | 2027-02-14 |
-| [ToEvidence](metrics.go/ToEvidence.md) | method | 🟢 B+ | 88.9% | certified | 2027-02-14 |
+| [ruffJSONFinding](tools.go/ruffJSONFinding.md) | class | 🟢 B | 85.6% | certified | 2027-02-15 |
+| [analyzeFunc](structural.go/analyzeFunc.md) | function | 🟢 B | 86.1% | certified | 2027-02-15 |
+| [exprTypeName](structural.go/exprTypeName.md) | function | 🟢 A | 93.3% | certified | 2027-02-15 |
 
 ---
 
