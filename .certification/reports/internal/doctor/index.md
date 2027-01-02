@@ -3,15 +3,14 @@
 [← All Packages](../../index.md) · [← Report Card](../../../REPORT_CARD.md)
 
 **Grade:** 🟢 B (86.1%)  
-**Units:** 3 · **Passing:** 3 / 3
+**Units:** 2 · **Passing:** 2 / 2
 
 ## Units
 
 | Unit | Type | Grade | Score | Status | Expires |
 |------|------|:-----:|------:|--------|--------:|
-| [checkTools](doctor.go/checkTools.md) | method | 🟢 B | 83.3% | certified | 2027-02-15 |
-| [FormatReport](doctor.go/FormatReport.md) | function | 🟢 B | 86.1% | certified | 2027-02-15 |
-| [AllDone](onboard.go/AllDone.md) | method | 🟢 B+ | 88.9% | certified | 2027-02-15 |
+| [HasFailures](doctor.go/HasFailures.md) | method | 🟢 B | 86.1% | certified | 2027-02-16 |
+| [addToolWarn](doctor.go/addToolWarn.md) | method | 🟢 B | 86.1% | certified | 2027-02-16 |
 
 ---
 
